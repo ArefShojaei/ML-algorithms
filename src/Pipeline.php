@@ -56,7 +56,7 @@ use RuntimeException;
  *   predict(samples):
  *       data = samples
  *       for each transformer, in order:  transform (already fitted
- * *     by train - never fitted again) the final data goes to the
+ *       by train - never fitted again) the final data goes to the
  *       estimator's predict()
  *
  * The pipeline CLONES every transformer at construction time, so the
