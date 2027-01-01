@@ -1,0 +1,41 @@
+message,label
+"buy cheap pills online now",spam
+"cheap pills best price buy now",spam
+"win a free prize claim now",spam
+"congratulations you won a free prize",spam
+"claim your free prize today",spam
+"buy now cheap luxury watches",spam
+"luxury watches cheap discount buy",spam
+"free pills win money now",spam
+"you won money claim your prize",spam
+"discount pills best price online",spam
+"win money fast free bonus",spam
+"buy cheap software discount now",spam
+"get rich fast claim your money",spam
+"free bonus pills buy online",spam
+"best price luxury watches claim now",spam
+"cheap discount win a free prize",spam
+"fast money now buy pills",spam
+"your free luxury watches discount",spam
+"claim now cheap pills bonus",spam
+"win fast money free online",spam
+"please review the meeting report",ham
+"the meeting is scheduled for friday",ham
+"can we reschedule our meeting tomorrow",ham
+"i attached the project report for review",ham
+"lunch tomorrow with the team",ham
+"thanks for sending the report",ham
+"the project deadline is next week",ham
+"can you review my pull request",ham
+"family dinner on sunday",ham
+"the report looks good to me",ham
+"meeting notes attached for the team",ham
+"our project review is on monday",ham
+"dinner with family this weekend",ham
+"please send the meeting agenda",ham
+"the team finished the project review",ham
+"coffee with friends tomorrow morning",ham
+"review the report before the meeting",ham
+"the weekly team meeting is confirmed",ham
+"i will send the final report today",ham
+"project update attached thanks",ham
